@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\models\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{2d7728c2-de0a-45b5-99aa-89b609dfde73}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T02:49:14.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T18:17:56.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Models\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\ConexionDB.cs",
+              "RelativeToolTip": "ONPE-tarea\\Models\\ConexionDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:47:01.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Program.cs",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Program.cs",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Program.cs",
+              "RelativeToolTip": "ONPE-tarea\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T02:51:13.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-14T18:13:14.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T02:50:15.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T02:48:40.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ONPE-tarea\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T02:50:17.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ONPE-tarea\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ONPE-tarea\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T02:50:26.801Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
