@@ -93,6 +93,17 @@ namespace ONPE_tarea.Controllers
         }
 
         [HttpGet]
+        public IActionResult FiltroUbigeo(string Obtener, int id = 0)
+        {
+            FiltroDAO filtrar = new FiltroDAO();
+            List<Filtro> filtros = new List<Filtro>();
+
+            filtros = filtrar.ObtenerFiltros(Obtener, id);
+
+            return View(filtros);
+        }
+
+        [HttpGet]
         public IActionResult ShowList()
         {
             VotosDAO votos = new VotosDAO();

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ONPE-tarea")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+826111fe7e68059883227934b63394fcc369a8c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7a6a5a512707583a73f18f2085c994e9701cfce")]
 [assembly: System.Reflection.AssemblyProductAttribute("ONPE-tarea")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ONPE-tarea")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
