@@ -1,0 +1,32 @@
+﻿@model List<Votos>
+
+<h2>Lista de votos en el extranjero</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Detalle</th>
+            <th>Total Votos</th>
+            <th>% Total Votos</th>
+            <th>Total Ausentes</th>
+            <th>% Total Ausentes</th>
+            <th>Electores Hábiles</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var voto in Model)
+        {
+            <tr>
+                <td>@voto.Id</td>
+                <td>@voto.Detalle</td>
+                <td>@voto.TotalVotos</td>
+                <td>@voto.PTotalVotos</td>
+                <td>@voto.TotalAusentes</td>
+                <td>@voto.PTotalAusentes</td>
+                <td>@voto.ElectoresHabiles</td>
+            </tr>
+        }
+    </tbody>
+</table>
