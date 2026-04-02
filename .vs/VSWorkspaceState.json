@@ -2,10 +2,11 @@
   "ExpandedNodes": [
     "",
     "\\ONPE-tarea",
-    "\\ONPE-tarea\\Content",
     "\\ONPE-tarea\\Controllers",
-    "\\ONPE-tarea\\Models"
+    "\\ONPE-tarea\\Models",
+    "\\ONPE-tarea\\Views",
+    "\\ONPE-tarea\\Views\\Home"
   ],
-  "SelectedNode": "\\ONPE-tarea",
+  "SelectedNode": "\\ONPE-tarea\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
