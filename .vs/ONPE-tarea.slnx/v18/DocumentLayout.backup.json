@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\filtroubigeo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\filtroubigeo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\models\\filtrodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\models\\filtrodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\filtroubigeo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\filtroubigeo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\models\\filtro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,16 +23,20 @@
       "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\participacion_total.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\participacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\participacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\verlista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\verlista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\views\\home\\participacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\views\\home\\participacion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|c:\\users\\josue\\desktop\\asp.net projects\\onpe-tarea\\onpe-tarea\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31DFEC2-5120-88EF-3AC8-C496DD400A55}|ONPE-tarea\\ONPE-tarea.csproj|solutionrelative:onpe-tarea\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -68,24 +68,23 @@
         },
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "FiltroUbigeo.cshtml",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\FiltroUbigeo.cshtml",
               "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\FiltroUbigeo.cshtml",
               "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\FiltroUbigeo.cshtml",
               "RelativeToolTip": "ONPE-tarea\\Views\\Home\\FiltroUbigeo.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAH0AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-16T07:22:01.023Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-16T07:22:01.023Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Filtro.cs",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\Filtro.cs",
               "RelativeDocumentMoniker": "ONPE-tarea\\Models\\Filtro.cs",
@@ -93,25 +92,24 @@
               "RelativeToolTip": "ONPE-tarea\\Models\\Filtro.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T07:03:05.044Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-16T07:03:05.044Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "FiltroDAO.cs",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\FiltroDAO.cs",
               "RelativeDocumentMoniker": "ONPE-tarea\\Models\\FiltroDAO.cs",
               "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Models\\FiltroDAO.cs",
               "RelativeToolTip": "ONPE-tarea\\Models\\FiltroDAO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAhwFQAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T06:18:00.584Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "participacion_total.cshtml",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\participacion_total.cshtml",
               "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\participacion_total.cshtml",
@@ -119,12 +117,11 @@
               "RelativeToolTip": "ONPE-tarea\\Views\\Home\\participacion_total.cshtml",
               "ViewState": "AgIAAIoAAAAAAAAAAAAAAKkAAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-15T20:06:57.264Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T20:06:57.264Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\Index.cshtml",
@@ -132,24 +129,24 @@
               "RelativeToolTip": "ONPE-tarea\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-15T19:05:34.525Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T19:05:34.525Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Program.cs",
               "RelativeDocumentMoniker": "ONPE-tarea\\Program.cs",
               "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Program.cs",
               "RelativeToolTip": "ONPE-tarea\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T19:04:49.083Z"
+              "WhenOpened": "2026-03-15T19:04:49.083Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "verLista.cshtml",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\verLista.cshtml",
               "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\verLista.cshtml",
@@ -161,13 +158,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "participacion.cshtml",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\participacion.cshtml",
               "RelativeDocumentMoniker": "ONPE-tarea\\Views\\Home\\participacion.cshtml",
               "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Views\\Home\\participacion.cshtml",
               "RelativeToolTip": "ONPE-tarea\\Views\\Home\\participacion.cshtml",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAFUAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFUAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-14T23:12:27.807Z"
             }
@@ -179,13 +176,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "ONPE-tarea\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\Josue\\Desktop\\ASP.NET Projects\\ONPE-tarea\\ONPE-tarea\\Controllers\\HomeController.cs",
               "RelativeToolTip": "ONPE-tarea\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAwwGgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-14T23:35:59.155Z",
               "EditorCaption": ""
